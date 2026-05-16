@@ -3,21 +3,18 @@ SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0;
 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION';
 
 -- -----------------------------------------------------
--- remove old tables
--- -----------------------------------------------------
-drop table if exists bgdb.synapseconnections;
-drop table if exists bgdb.synapses; 
-drop table if exists bgdb.neurons; 
-drop table if exists bgdb.user;
--- -----------------------------------------------------
--- Schema bgdb
--- -----------------------------------------------------
-
--- -----------------------------------------------------
 -- Schema bgdb
 -- -----------------------------------------------------
 CREATE SCHEMA IF NOT EXISTS `bgdb` DEFAULT CHARACTER SET utf8 ;
 USE `bgdb` ;
+
+-- -----------------------------------------------------
+-- remove old tables
+-- -----------------------------------------------------
+DROP TABLE IF EXISTS `bgdb`.`synapseconnections`;
+DROP TABLE IF EXISTS `bgdb`.`synapses`;
+DROP TABLE IF EXISTS `bgdb`.`neurons`;
+DROP TABLE IF EXISTS `bgdb`.`user`;
 
 -- -----------------------------------------------------
 -- Table `bgdb`.`equation`
